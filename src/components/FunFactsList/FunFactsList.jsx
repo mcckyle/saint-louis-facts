@@ -1,15 +1,16 @@
 //Filename: FunFactsList.jsx
 //Author: Kyle McColgan
-//Date: 18 November 2026
+//Date: 16 December 2026
 //Description: This file contains the facts list for the Saint Louis Facts React project.
 
-import React from "react";
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import { facts as defaultFacts } from "../../data/facts";
 import "./FunFactsList.css";
 
 function FunFactsList({ facts = defaultFacts })
 {
+  const shouldReduceMotion = useReducedMotion();
+
   return (
     <section
       id="facts"
@@ -37,11 +38,11 @@ function FunFactsList({ facts = defaultFacts })
             <motion.li
               key={fact.title ?? index}
               className="fact-card surface-card"
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
+              whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
               transition={{
-                duration: 0.45,
-                delay: index * 0.04,
+                duration: shouldReduceMotion ? 0 : 0.45,
+                delay: shouldReduceMotion ? 0 : index * 0.04,
                 ease: "easeOut",
               }}
               viewport={{ once: true, margin: "-48px" }}

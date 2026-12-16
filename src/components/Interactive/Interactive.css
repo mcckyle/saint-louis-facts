@@ -57,6 +57,11 @@
 .interactive-button:focus-visible {
   outline-offset: 5px;
 }
+.interactive-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+  box-shadow: none;
+}
 
 .interactive-result {
   display: grid;
@@ -117,12 +122,12 @@
 }
 
 @media (hover: hover) {
-  .interactive-button:hover {
+  .interactive-button:not(:disabled):hover {
     transform: translateY(-2px);
     background: color-mix(in srgb, var(--primary) 86%, black);
     box-shadow: var(--shadow-lg);
   }
-  .interactive-button:hover span {
+  .interactive-button:not(:disabled):hover span {
     transform: translate(2px, -2px);
   }
 }

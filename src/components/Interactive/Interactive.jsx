@@ -1,16 +1,17 @@
 //Filename: Interactive.jsx
 //Author: Kyle McColgan
-//Date: 18 November 2026
+//Date: 16 December 2026
 //Description: This file contains the interactive component for the Saint Louis Facts React project.
 
-import React, { useState, useCallback } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import { useState, useCallback } from "react";
+import { motion, AnimatePresence, useReducedMotion } from "motion/react";
 import { facts } from "../../data/facts";
 import "./Interactive.css";
 
 export default function Interactive()
 {
     const [randomFact, setRandomFact] = useState(null);
+    const shouldReduceMotion = useReducedMotion();
 
     const getRandomFact = useCallback(() =>
     {
@@ -46,6 +47,7 @@ export default function Interactive()
             type="button"
             className="interactive-button"
             onClick={getRandomFact}
+            disabled={!facts.length}
           >
             {randomFact ? "Show Me Another Fact" : "Show Me a Fact"}
             <span aria-hidden="true">↗</span>
@@ -61,10 +63,10 @@ export default function Interactive()
                 <motion.article
                   key={randomFact.title ?? randomFact.description}
                   className="interactive-fact"
-                  initial={{ opacity: 0, y: 12 }}
+                  initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
                   animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -8 }}
-                  transition={{ duration: 0.3, ease: "easeOut" }}
+                  exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: -8 }}
+                  transition={{ duration: shouldReduceMotion ? 0 : 0.3, ease: "easeOut" }}
                 >
                   <span className="discovery-label">A Saint Louis discovery</span>
                   <h3 className="interactive-fact-title">{randomFact.title}</h3>
@@ -79,7 +81,7 @@ export default function Interactive()
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
-                  transition={{ duration: 0.2 }}
+                  transition={{ duration: shouldReduceMotion ? 0 : 0.2 }}
                 >
                   <span className="discovery-symbol" aria-hidden="true">✳</span>
                   <p>There is always more to discover.</p>

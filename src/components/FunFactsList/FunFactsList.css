@@ -3,15 +3,15 @@
 /* ====================================
    FunFactsList Styles.
 ======================================= */
-.fun-facts-heading {
-  max-width: 16ch;
-  margin-inline: auto;
-}
 .facts-header {
   display: grid;
   justify-items: center;
   gap: var(--space-sm);
   text-align: center;
+}
+.fun-facts-heading {
+  max-width: 16ch;
+  margin-inline: auto;
 }
 .facts-intro {
   max-width: 40rem;
