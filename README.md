@@ -1,58 +1,77 @@
 ![Workflow Status](https://github.com/mcckyle/saint-louis-facts/actions/workflows/ci.yml/badge.svg)
+[![License](https://img.shields.io/badge/License-MIT-blue)](./LICENSE)
 
 # Saint Louis Facts
 
-🏙️ Discover interesting facts about Saint Louis, Missouri! Built with React for an interactive and engaging experience.
+Discover the history, culture, architecture, and character of **Saint Louis, Missouri** through an
+interactive collection of fascinating local facts.
 
-## 🌟 Features
+[Explore Saint Louis Facts](https://mcckyle.github.io/saint-louis-facts/#top)
 
-- 🏙️ **Discover** a curated list of fascinating facts about Saint Louis.
-- 🎲 **Surprise Yourself** with a random fact at the click of a button.
-- 📱 **Responsive Design** for an enjoyable experience on any device.
-- 🖱️ **Interactive and User-Friendly** interface to explore facts with ease.
+## Overview
 
-## 🛠️ Technologies Used
+Saint Louis Facts celebrates the stories and traditions that make the Gateway to the West
+remarkable. From historic landmarks and architectural achievements to local culture and
+community, the project offers an approachable way to discover more about the city.
 
-- **React**: A robust JavaScript library for building dynamic and interactive user interfaces.
-- **Vite**: A fast and modern build tool optimized for frontend development, enabling quick setup and hot module replacement (HMR).
-- **HTML/CSS**: For structuring and designing a responsive, user-friendly application.
-- **JavaScript (ES6+)**: Enhancing functionality with modern syntax and state management.
-- **Deployment**: Hosted via [GitHub Pages](https://pages.github.com/) for easy public access.
-- **Continuous Integration**: Automated testing and builds powered by [GitHub Actions](https://github.com/features/actions).
+## Features
 
-## 🚀 Installation
+- **Curated Facts**: Explore historical and cultural facts about Saint Louis.
+- **Random Discovery**: Reveal a randomly selected fact with an interactive experience.
+- **Responsive Design**: Enjoy a consistent experience across desktop and mobile devices.
+- **Source References**: Explore supporting resources accompanying individual facts.
+- **Accessibility**: Semantic markup and reduced-motion support.
 
-Follow these steps to set up and run the project locally:
+## Technology
 
-1. **Clone the Repository**
-   Use the following command to clone the project repository to your local machine:
+| Technology | Purpose |
+| --- | --- |
+| [React](https://react.dev/) | Component-based user interface  |
+| [Vite](https://vite.dev/) | Development server and production builds |
+| JavaScript | Application functionality |
+| CSS | Responsive styling and visual design  |
+| Motion | Interface animations and transitions |
+| Vitest | Component testing |
+| GitHub Actions | Continuous integration |
+| GitHub Pages | Application hosting |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+
+### Installation
+
+Clone the repository:
    ```bash
    git clone https://github.com/mcckyle/saint-louis-facts.git
    ```
    
-2. Navigate into the project directory:
+Navigate into the project directory:
    ```bash
    cd saint-louis-facts
    ```
 
-3. Install dependencies:
+Install dependencies:
    ```bash
    npm install
    ```
 
-## Usage
+### Development
 
-1. Run the application locally with Vite:
+Start the Vite development server:
    ```bash
    npm run dev
    ```
 
-2. Open your browser and visit the URL provided by Vite, typically:
-   ```
+Open the URL provided by Vite, typically:
+   ```bash
    http://localhost:5173/saint-louis-facts/
    ```
 
-You will see the landing page with facts about Greater Saint Louis. Click the **Show Me a Fact** button to display a random fact.
+The application will automatically reload as you make changes.
 
 ## Project Structure
 
@@ -67,12 +86,6 @@ saint-louis-facts/
 │   │   ├── ci.yml             # Github Actions config.
 │   │   └── format-code.yml
 │   └── dependabot.yml
-│
-├── node_modules/
-│   └── /...                   # Node JS dependencies.
-│
-├── dist/
-│   └── /...                   # Vite build folder.
 │
 ├── src/
 │   ├── components/
@@ -130,19 +143,30 @@ saint-louis-facts/
 └── LICENSE                   # Project documentation
 ```
 
+## Deployment
+
+The application is hosted on **GitHub Pages**.
+
+Continuous integration is managed through GitHub Actions, which automates project checks
+and build workflows.
+
+- [Live application](https://mcckyle.github.io/saint-louis-facts/#top)
+- [GitHub Repository](https://github.com/mcckyle/saint-louis-facts)
+- [Workflow Status](https://github.com/mcckyle/saint-louis-facts/actions/workflows/ci.yml/badge.svg)
+
 ## Contributing
 
-We welcome contributions to improve this project! To contribute:
+Contributions and suggestions are welcome.
 
 1. Fork the repository.
-2. Create a new branch (`git checkout -b feature-name`).
-3. Commit your changes (`git commit -am 'Add new feature'`).
-4. Push to the branch (`git push origin feature-name`).
-5. Create a new Pull Request.
+2. Create a feature branch (`git checkout -b feature-name`).
+3. Commit your changes (`git commit -am 'Add feature description'`).
+4. Push your branch (`git push origin feature-name`).
+5. Open a Pull Request describing your changes.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the [MIT License](LICENSE).
 
 ## Acknowledgements
 
