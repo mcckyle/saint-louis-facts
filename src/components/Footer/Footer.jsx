@@ -1,9 +1,8 @@
 //Filename: Footer.jsx
 //Author: Kyle McColgan
-//Date: 18 November 2026
+//Date: 16 December 2026
 //Description: This file contains the footer component for the Saint Louis Facts React project.
 
-import React from "react";
 import "./Footer.css";
 
 function Footer()
@@ -23,7 +22,7 @@ function Footer()
           </p>
         </div>
 
-        <nav className="footer-nav" aria-label="Footer navigation">
+        <nav aria-label="Footer navigation">
           <ul className="footer-links">
             <li>
               <a

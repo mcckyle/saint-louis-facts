@@ -1,9 +1,8 @@
 //Filename: Header.jsx
 //Author: Kyle McColgan
-//Date: 19 September 2026
+//Date: 16 December 2026
 //Description: This file contains the header component for the Saint Louis Facts React project.
 
-import React from "react";
 import gatewayArchImage from "../../assets/images/gateway-arch-background.jpg";
 import "./Header.css";
 
@@ -19,7 +18,7 @@ function Header({ scrollTargetRef })
   };
 
   return (
-    <header className="header">
+    <header className="header" aria-labelledby="page-title">
       <div className="header-hero" aria-hidden="true">
         <img
           src={gatewayArchImage}

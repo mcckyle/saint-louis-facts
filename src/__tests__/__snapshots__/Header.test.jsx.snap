@@ -3,6 +3,7 @@
 exports[`Header Component > Header matches snapshot 1`] = `
 <DocumentFragment>
   <header
+    aria-labelledby="page-title"
     class="header"
   >
     <div

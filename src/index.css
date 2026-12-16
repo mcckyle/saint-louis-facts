@@ -45,7 +45,6 @@
   --section-padding: clamp(4rem, 8vw, 7rem);
   --page-padding: clamp(1rem, 4vw, 3.5rem);
   --content-width: 1200px;
-  --measure-copy: 44ch;
 
   /* Radius. */
   --radius-sm: 0.75rem;
@@ -116,10 +115,6 @@ button {
   border: 0;
   background: none;
   color: inherit;
-}
-p {
-  max-width: var(--measure-copy);
-  margin: 0; /* Margin important for spacing purposes. */
 }
 
 /* ====================================

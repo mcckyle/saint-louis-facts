@@ -72,8 +72,6 @@
   gap: clamp(3rem, 7vh, 5rem);
 
   width: min(100%, var(--content-width));
-  min-height: 100vh;
-  min-height: 100svh;
   margin-inline: auto;
   padding: var(--page-padding);
 }
@@ -142,12 +140,6 @@
     transform: translateY(3px);
     background: rgb(255 255 255 / 12%);
     border-color: rgb(255 255 255 / 56%);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .scroll-cue {
-    transition: none;
   }
 }
 
